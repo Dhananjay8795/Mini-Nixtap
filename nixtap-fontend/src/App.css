@@ -1,0 +1,134 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+}
+
+/* Header */
+
+.header {
+    background: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    margin-bottom: 10px;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    margin: 30px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+/* Form */
+
+.form-section {
+    flex: 1;
+    min-width: 350px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.form-section h2 {
+    text-align: center;
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.form-section input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.form-section input:focus {
+    outline: none;
+    border-color: #0d6efd;
+}
+
+.form-section button {
+    width: 100%;
+    padding: 12px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.form-section button:hover {
+    background: #084db5;
+}
+
+/* Business Card */
+
+.card-section {
+    flex: 1;
+    min-width: 350px;
+}
+
+.card-section h2 {
+    text-align: center;
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.business-card {
+    background: white;
+    border: 2px solid #0d6efd;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.business-card h3 {
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+.business-card p {
+    margin: 8px 0;
+}
+
+.business-card hr {
+    margin: 15px 0;
+}
+
+.qr-code {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+}
+
