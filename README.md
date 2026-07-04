@@ -159,11 +159,13 @@ http://localhost:5173
 
 ### Home Page
 
-(Add Screenshot Here)
+<img width="1911" height="925" alt="Screenshot 2026-07-05 011009" src="https://github.com/user-attachments/assets/0efe61e8-67ac-4f02-af8f-e1d2040b165f" />
+
 
 ### Business Card
 
-(Add Screenshot Here)
+<img width="857" height="697" alt="image" src="https://github.com/user-attachments/assets/ab0d5f08-c3b4-4e4d-97d6-e8046b2a4acb" />
+
 
 ---
 
